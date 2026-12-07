@@ -1,0 +1,9 @@
+pdb_id,partner_label,bsa_fcgrt_b2m_heterodimer_a2,partner_bsa_total_a2,dsasa_fcgrt_with_b2m_a2,dsasa_b2m_direct_a2,b2m_share_of_receptor_dsasa_pct,b2m_missing_pct,dsasa_fcgrt_b2m_ablated_a2,dsasa_glycan_retained_a2,n_glycans_stripped,n_epitope_fcgrt,n_epitope_b2m
+4N0U,IgG1-Fc + HSA,1415.75,2293.48,1981.92,316.41,13.77,0.0,2026.32,2298.33,0,47,13
+9MI6,Nipocalimab Fab,1421.38,927.1,878.0,116.61,11.72,0.0,891.1,994.61,1,21,4
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),1289.76,612.57,554.75,55.66,9.12,16.8,560.57,610.41,0,17,3
+6FGB,Rozanolixizumab Fab,1301.11,928.52,854.64,69.48,7.52,0.0,856.88,924.12,0,28,2
+9TF0,Echovirus 18 capsid (VP1-VP4),601.92,1135.67,1190.67,0.0,0.0,71.7,1190.67,1190.67,0,29,0
+9WYD,Human Astrovirus 8 VP27 spike,1291.58,529.71,531.98,0.0,0.0,2.0,531.98,531.98,0,14,0
+6C98,"UCB-84 (ER7, (R)-dihydro)",1381.56,311.78,169.26,69.46,29.1,0.0,218.26,238.72,0,12,6
+6C99,"UCB-303 (EQY, (R)-dihydro)",1413.56,368.35,211.21,72.66,25.6,0.0,268.38,283.86,1,12,7

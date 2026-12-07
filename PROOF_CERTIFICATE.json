@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-b608e6a19c58",
+  "issued_at_utc": "2026-12-07T15:42:09Z",
+  "topic_id": "FCRN-ANTAGONISTS-AUTOIMMUNE-IGG",
+  "project": "frontier-immuno-autoimmune",
+  "workspace": "2026-12-07-immuno-fcrn-antagonists",
+  "pdf_filename": "FcRn_Antagonist_Translational_Atlas_Preprint.pdf",
+  "pdf_sha256": "540a66cc28ba11cfc37e4b38c033e77c9fa518278ff471aebbd153e0b540aa68",
+  "pdf_bytes": 2783393,
+  "preproof_lint_passed": true,
+  "rigor_score": 89,
+  "rigor_grade": "A",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-immuno-fcrn-antagonists\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (9 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gitignore"
+}

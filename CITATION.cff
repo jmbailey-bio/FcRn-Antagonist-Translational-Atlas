@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "Comparative Structural Epitopes, Genetics, Blood Transcriptomics, and Pharmacovigilance of FcRn Antagonists in Myasthenia Gravis"
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: Independent Researcher
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24943304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas"
+url: "https://jmbailey-bio.github.io/papers/fcrn-antagonists-autoimmune-igg.html"
+keywords:
+  - FcRn
+  - efgartigimod
+  - rozanolixizumab
+  - nipocalimab
+  - myasthenia gravis
+  - complement C5
+  - structural biology
+  - pharmacovigilance
+  - FAERS

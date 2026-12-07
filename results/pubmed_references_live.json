@@ -1,0 +1,515 @@
+{
+  "adapt_2021": {
+    "pmid": "34146511",
+    "authors_first6": [
+      "Howard JF",
+      "Bril V",
+      "Vu T",
+      "Karam C",
+      "Peric S",
+      "Margania T"
+    ],
+    "n_authors": 17,
+    "title": "Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT): a multicentre, randomised, placebo-controlled, phase 3 trial",
+    "journal": "Lancet Neurol",
+    "year": "2021",
+    "volume": "20",
+    "issue": "7",
+    "pages_or_eloc": "526–536",
+    "doi": "10.1016/S1474-4422(21)00159-9",
+    "errata": [
+      "Erratum in: Lancet Neurol. 2021 Aug;20(8):e5. doi:10.1016/S1474-4422(21)00216-7. PMID:34302790."
+    ],
+    "vancouver": "Howard JF, Bril V, Vu T, Karam C, Peric S, Margania T, et al. Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT): a multicentre, randomised, placebo-controlled, phase 3 trial. Lancet Neurol. 2021;20(7):526–536. doi:10.1016/S1474-4422(21)00159-9. PMID:34146511. Erratum in: Lancet Neurol. 2021 Aug;20(8):e5. doi:10.1016/S1474-4422(21)00216-7. PMID:34302790."
+  },
+  "mycaring_2023": {
+    "pmid": "37059507",
+    "authors_first6": [
+      "Bril V",
+      "Drużdż A",
+      "Grosskreutz J",
+      "Habib AA",
+      "Mantegazza R",
+      "Sacconi S"
+    ],
+    "n_authors": 16,
+    "title": "Safety and efficacy of rozanolixizumab in patients with generalised myasthenia gravis (MycarinG): a randomised, double-blind, placebo-controlled, adaptive phase 3 study",
+    "journal": "Lancet Neurol",
+    "year": "2023",
+    "volume": "22",
+    "issue": "5",
+    "pages_or_eloc": "383–394",
+    "doi": "10.1016/S1474-4422(23)00077-7",
+    "errata": [
+      "Erratum in: Lancet Neurol. 2023 Oct;22(10):e11. doi:10.1016/S1474-4422(23)00336-8. PMID:37739577."
+    ],
+    "vancouver": "Bril V, Drużdż A, Grosskreutz J, Habib AA, Mantegazza R, Sacconi S, et al. Safety and efficacy of rozanolixizumab in patients with generalised myasthenia gravis (MycarinG): a randomised, double-blind, placebo-controlled, adaptive phase 3 study. Lancet Neurol. 2023;22(5):383–394. doi:10.1016/S1474-4422(23)00077-7. PMID:37059507. Erratum in: Lancet Neurol. 2023 Oct;22(10):e11. doi:10.1016/S1474-4422(23)00336-8. PMID:37739577."
+  },
+  "vivacity_2025": {
+    "pmid": "39862879",
+    "authors_first6": [
+      "Antozzi C",
+      "Vu T",
+      "Ramchandren S",
+      "Nowak RJ",
+      "Farmakidis C",
+      "Bril V"
+    ],
+    "n_authors": 23,
+    "title": "Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3): a phase 3, randomised, double-blind, placebo-controlled study",
+    "journal": "Lancet Neurol",
+    "year": "2025",
+    "volume": "24",
+    "issue": "2",
+    "pages_or_eloc": "105–116",
+    "doi": "10.1016/S1474-4422(24)00498-8",
+    "errata": [],
+    "vancouver": "Antozzi C, Vu T, Ramchandren S, Nowak RJ, Farmakidis C, Bril V, et al. Safety and efficacy of nipocalimab in adults with generalised myasthenia gravis (Vivacity-MG3): a phase 3, randomised, double-blind, placebo-controlled study. Lancet Neurol. 2025;24(2):105–116. doi:10.1016/S1474-4422(24)00498-8. PMID:39862879."
+  },
+  "adhere_2024": {
+    "pmid": "39304241",
+    "authors_first6": [
+      "Allen JA",
+      "Lin J",
+      "Basta I",
+      "Dysgaard T",
+      "Eggers C",
+      "Guptill JT"
+    ],
+    "n_authors": 27,
+    "title": "Safety, tolerability, and efficacy of subcutaneous efgartigimod in patients with chronic inflammatory demyelinating polyradiculoneuropathy (ADHERE): a multicentre, randomised-withdrawal, double-blind, placebo-controlled, phase 2 trial",
+    "journal": "Lancet Neurol",
+    "year": "2024",
+    "volume": "23",
+    "issue": "10",
+    "pages_or_eloc": "1013–1024",
+    "doi": "10.1016/S1474-4422(24)00309-0",
+    "errata": [
+      "Erratum in: Lancet Neurol. 2025 May;24(5):e8. doi:10.1016/S1474-4422(25)00108-5. PMID:40154516."
+    ],
+    "vancouver": "Allen JA, Lin J, Basta I, Dysgaard T, Eggers C, Guptill JT, et al. Safety, tolerability, and efficacy of subcutaneous efgartigimod in patients with chronic inflammatory demyelinating polyradiculoneuropathy (ADHERE): a multicentre, randomised-withdrawal, double-blind, placebo-controlled, phase 2 trial. Lancet Neurol. 2024;23(10):1013–1024. doi:10.1016/S1474-4422(24)00309-0. PMID:39304241. Erratum in: Lancet Neurol. 2025 May;24(5):e8. doi:10.1016/S1474-4422(25)00108-5. PMID:40154516."
+  },
+  "regain_2017": {
+    "pmid": "29066163",
+    "authors_first6": [
+      "Howard JF",
+      "Utsugisawa K",
+      "Benatar M",
+      "Murai H",
+      "Barohn RJ",
+      "Illa I"
+    ],
+    "n_authors": 16,
+    "title": "Safety and efficacy of eculizumab in anti-acetylcholine receptor antibody-positive refractory generalised myasthenia gravis (REGAIN): a phase 3, randomised, double-blind, placebo-controlled, multicentre study",
+    "journal": "Lancet Neurol",
+    "year": "2017",
+    "volume": "16",
+    "issue": "12",
+    "pages_or_eloc": "976–986",
+    "doi": "10.1016/S1474-4422(17)30369-1",
+    "errata": [
+      "Erratum in: Lancet Neurol. 2017 Dec;16(12):954. doi:10.1016/S1474-4422(17)30377-0. PMID:29165251."
+    ],
+    "vancouver": "Howard JF, Utsugisawa K, Benatar M, Murai H, Barohn RJ, Illa I, et al. Safety and efficacy of eculizumab in anti-acetylcholine receptor antibody-positive refractory generalised myasthenia gravis (REGAIN): a phase 3, randomised, double-blind, placebo-controlled, multicentre study. Lancet Neurol. 2017;16(12):976–986. doi:10.1016/S1474-4422(17)30369-1. PMID:29066163. Erratum in: Lancet Neurol. 2017 Dec;16(12):954. doi:10.1016/S1474-4422(17)30377-0. PMID:29165251."
+  },
+  "champion_2022": {
+    "pmid": "38319212",
+    "authors_first6": [
+      "Vu T",
+      "Meisel A",
+      "Mantegazza R",
+      "Annane D",
+      "Katsuno M",
+      "Aguzzi R"
+    ],
+    "n_authors": 10,
+    "title": "Terminal Complement Inhibitor Ravulizumab in Generalized Myasthenia Gravis",
+    "journal": "NEJM Evid",
+    "year": "2022",
+    "volume": "1",
+    "issue": "5",
+    "pages_or_eloc": "EVIDoa2100066",
+    "doi": "10.1056/EVIDoa2100066",
+    "errata": [],
+    "vancouver": "Vu T, Meisel A, Mantegazza R, Annane D, Katsuno M, Aguzzi R, et al. Terminal Complement Inhibitor Ravulizumab in Generalized Myasthenia Gravis. NEJM Evid. 2022;1(5):EVIDoa2100066. doi:10.1056/EVIDoa2100066. PMID:38319212."
+  },
+  "raise_2023": {
+    "pmid": "37059508",
+    "authors_first6": [
+      "Howard JF",
+      "Bresch S",
+      "Genge A",
+      "Hewamadduma C",
+      "Hinton J",
+      "Hussain Y"
+    ],
+    "n_authors": 25,
+    "title": "Safety and efficacy of zilucoplan in patients with generalised myasthenia gravis (RAISE): a randomised, double-blind, placebo-controlled, phase 3 study",
+    "journal": "Lancet Neurol",
+    "year": "2023",
+    "volume": "22",
+    "issue": "5",
+    "pages_or_eloc": "395–406",
+    "doi": "10.1016/S1474-4422(23)00080-7",
+    "errata": [],
+    "vancouver": "Howard JF, Bresch S, Genge A, Hewamadduma C, Hinton J, Hussain Y, et al. Safety and efficacy of zilucoplan in patients with generalised myasthenia gravis (RAISE): a randomised, double-blind, placebo-controlled, phase 3 study. Lancet Neurol. 2023;22(5):395–406. doi:10.1016/S1474-4422(23)00080-7. PMID:37059508."
+  },
+  "mclaren_2026": {
+    "pmid": "42467874",
+    "authors_first6": [
+      "McLaren NP",
+      "Rosati M",
+      "Zhong W",
+      "Hussain S",
+      "Funaro MC",
+      "Nowak RJ"
+    ],
+    "n_authors": 7,
+    "title": "Comparison of the Efficacy and Safety of Myasthenia Gravis Treatments: A Bayesian Network Meta-Analysis",
+    "journal": "Neurology",
+    "year": "2026",
+    "volume": "107",
+    "issue": "3",
+    "pages_or_eloc": "e218351",
+    "doi": "10.1212/WNL.0000000000218351",
+    "errata": [],
+    "vancouver": "McLaren NP, Rosati M, Zhong W, Hussain S, Funaro MC, Nowak RJ, et al. Comparison of the Efficacy and Safety of Myasthenia Gravis Treatments: A Bayesian Network Meta-Analysis. Neurology. 2026;107(3):e218351. doi:10.1212/WNL.0000000000218351. PMID:42467874."
+  },
+  "yasuda_2026": {
+    "pmid": "41915176",
+    "authors_first6": [
+      "Yasuda M",
+      "Uzawa A",
+      "Handa H",
+      "Ogaya E",
+      "Kurumada K",
+      "Takasaka K"
+    ],
+    "n_authors": 8,
+    "title": "Opposing effects of efgartigimod and rozanolixizumab on serum albumin levels in patients with generalized myasthenia gravis",
+    "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+    "year": "2026",
+    "volume": "399",
+    "issue": "9",
+    "pages_or_eloc": "14581–14585",
+    "doi": "10.1007/s00210-026-05274-0",
+    "errata": [],
+    "vancouver": "Yasuda M, Uzawa A, Handa H, Ogaya E, Kurumada K, Takasaka K, et al. Opposing effects of efgartigimod and rozanolixizumab on serum albumin levels in patients with generalized myasthenia gravis. Naunyn Schmiedebergs Arch Pharmacol. 2026;399(9):14581–14585. doi:10.1007/s00210-026-05274-0. PMID:41915176."
+  },
+  "zouvelou_2026": {
+    "pmid": "41627711",
+    "authors_first6": [
+      "Zouvelou V",
+      "Patas K",
+      "Strataki E",
+      "Froukala E",
+      "Dimitrakopoulos A"
+    ],
+    "n_authors": 5,
+    "title": "Rozanolixizumab-induced aseptic meningitis in AChR-thymoma associated myasthenia gravis",
+    "journal": "Acta Neurol Belg",
+    "year": "2026",
+    "volume": "126",
+    "issue": "2",
+    "pages_or_eloc": "717–718",
+    "doi": "10.1007/s13760-026-03000-4",
+    "errata": [],
+    "vancouver": "Zouvelou V, Patas K, Strataki E, Froukala E, Dimitrakopoulos A. Rozanolixizumab-induced aseptic meningitis in AChR-thymoma associated myasthenia gravis. Acta Neurol Belg. 2026;126(2):717–718. doi:10.1007/s13760-026-03000-4. PMID:41627711."
+  },
+  "oganesyan_2014": {
+    "pmid": "24469444",
+    "authors_first6": [
+      "Oganesyan V",
+      "Damschroder MM",
+      "Cook KE",
+      "Li Q",
+      "Gao C",
+      "Wu H"
+    ],
+    "n_authors": 7,
+    "title": "Structural insights into neonatal Fc receptor-based recycling mechanisms",
+    "journal": "J Biol Chem",
+    "year": "2014",
+    "volume": "289",
+    "issue": "11",
+    "pages_or_eloc": "7812–24",
+    "doi": "10.1074/jbc.M113.537563",
+    "errata": [],
+    "vancouver": "Oganesyan V, Damschroder MM, Cook KE, Li Q, Gao C, Wu H, et al. Structural insights into neonatal Fc receptor-based recycling mechanisms. J Biol Chem. 2014;289(11):7812–24. doi:10.1074/jbc.M113.537563. PMID:24469444."
+  },
+  "seth_2025": {
+    "pmid": "39936406",
+    "authors_first6": [
+      "Seth NP",
+      "Xu R",
+      "DuPrie M",
+      "Choudhury A",
+      "Sihapong S",
+      "Tyler S"
+    ],
+    "n_authors": 29,
+    "title": "Nipocalimab, an immunoselective FcRn blocker that lowers IgG and has unique molecular properties",
+    "journal": "MAbs",
+    "year": "2025",
+    "volume": "17",
+    "issue": "1",
+    "pages_or_eloc": "2461191",
+    "doi": "10.1080/19420862.2025.2461191",
+    "errata": [],
+    "vancouver": "Seth NP, Xu R, DuPrie M, Choudhury A, Sihapong S, Tyler S, et al. Nipocalimab, an immunoselective FcRn blocker that lowers IgG and has unique molecular properties. MAbs. 2025;17(1):2461191. doi:10.1080/19420862.2025.2461191. PMID:39936406."
+  },
+  "brinkhaus_2022": {
+    "pmid": "36241613",
+    "authors_first6": [
+      "Brinkhaus M",
+      "Pannecoucke E",
+      "van der Kooi EJ",
+      "Bentlage AEH",
+      "Derksen NIL",
+      "Andries J"
+    ],
+    "n_authors": 14,
+    "title": "The Fab region of IgG impairs the internalization pathway of FcRn upon Fc engagement",
+    "journal": "Nat Commun",
+    "year": "2022",
+    "volume": "13",
+    "issue": "1",
+    "pages_or_eloc": "6073",
+    "doi": "10.1038/s41467-022-33764-1",
+    "errata": [],
+    "vancouver": "Brinkhaus M, Pannecoucke E, van der Kooi EJ, Bentlage AEH, Derksen NIL, Andries J, et al. The Fab region of IgG impairs the internalization pathway of FcRn upon Fc engagement. Nat Commun. 2022;13(1):6073. doi:10.1038/s41467-022-33764-1. PMID:36241613."
+  },
+  "smith_2018": {
+    "pmid": "30130439",
+    "authors_first6": [
+      "Smith B",
+      "Kiessling A",
+      "Lledo-Garcia R",
+      "Dixon KL",
+      "Christodoulou L",
+      "Catley MC"
+    ],
+    "n_authors": 24,
+    "title": "Generation and characterization of a high affinity anti-human FcRn antibody, rozanolixizumab, and the effects of different molecular formats on the reduction of plasma IgG concentration",
+    "journal": "MAbs",
+    "year": "2018",
+    "volume": "10",
+    "issue": "7",
+    "pages_or_eloc": "1111–1130",
+    "doi": "10.1080/19420862.2018.1505464",
+    "errata": [],
+    "vancouver": "Smith B, Kiessling A, Lledo-Garcia R, Dixon KL, Christodoulou L, Catley MC, et al. Generation and characterization of a high affinity anti-human FcRn antibody, rozanolixizumab, and the effects of different molecular formats on the reduction of plasma IgG concentration. MAbs. 2018;10(7):1111–1130. doi:10.1080/19420862.2018.1505464. PMID:30130439."
+  },
+  "mukhamedova_2026": {
+    "pmid": "42475568",
+    "authors_first6": [
+      "Mukhamedova L",
+      "Buchta D",
+      "Trebichalská Z",
+      "Levdansky Y",
+      "Moravcová J",
+      "Potěšil D"
+    ],
+    "n_authors": 14,
+    "title": "Particles of echovirus 18 open to release their genomes in vivo",
+    "journal": "Proc Natl Acad Sci U S A",
+    "year": "2026",
+    "volume": "123",
+    "issue": "30",
+    "pages_or_eloc": "e2601182123",
+    "doi": "10.1073/pnas.2601182123",
+    "errata": [],
+    "vancouver": "Mukhamedova L, Buchta D, Trebichalská Z, Levdansky Y, Moravcová J, Potěšil D, et al. Particles of echovirus 18 open to release their genomes in vivo. Proc Natl Acad Sci U S A. 2026;123(30):e2601182123. doi:10.1073/pnas.2601182123. PMID:42475568."
+  },
+  "wang_2026": {
+    "pmid": "41813687",
+    "authors_first6": [
+      "Wang W",
+      "Xu Y",
+      "Li Z",
+      "Liu D",
+      "Ma K",
+      "Wang R"
+    ],
+    "n_authors": 12,
+    "title": "The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development",
+    "journal": "Nat Commun",
+    "year": "2026",
+    "volume": "17",
+    "issue": "1",
+    "pages_or_eloc": "3799",
+    "doi": "10.1038/s41467-026-70465-5",
+    "errata": [],
+    "vancouver": "Wang W, Xu Y, Li Z, Liu D, Ma K, Wang R, et al. The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development. Nat Commun. 2026;17(1):3799. doi:10.1038/s41467-026-70465-5. PMID:41813687."
+  },
+  "stoppler_2018": {
+    "pmid": "29782488",
+    "authors_first6": [
+      "Stöppler D",
+      "Macpherson A",
+      "Smith-Penzel S",
+      "Basse N",
+      "Lecomte F",
+      "Deboves H"
+    ],
+    "n_authors": 25,
+    "title": "Insight into small molecule binding to the neonatal Fc receptor by X-ray crystallography and 100 kHz magic-angle-spinning NMR",
+    "journal": "PLoS Biol",
+    "year": "2018",
+    "volume": "16",
+    "issue": "5",
+    "pages_or_eloc": "e2006192",
+    "doi": "10.1371/journal.pbio.2006192",
+    "errata": [],
+    "vancouver": "Stöppler D, Macpherson A, Smith-Penzel S, Basse N, Lecomte F, Deboves H, et al. Insight into small molecule binding to the neonatal Fc receptor by X-ray crystallography and 100 kHz magic-angle-spinning NMR. PLoS Biol. 2018;16(5):e2006192. doi:10.1371/journal.pbio.2006192. PMID:29782488."
+  },
+  "wani_2006": {
+    "pmid": "16549777",
+    "authors_first6": [
+      "Wani MA",
+      "Haynes LD",
+      "Kim J",
+      "Bronson CL",
+      "Chaudhury C",
+      "Mohanty S"
+    ],
+    "n_authors": 9,
+    "title": "Familial hypercatabolic hypoproteinemia caused by deficiency of the neonatal Fc receptor, FcRn, due to a mutant beta2-microglobulin gene",
+    "journal": "Proc Natl Acad Sci U S A",
+    "year": "2006",
+    "volume": "103",
+    "issue": "13",
+    "pages_or_eloc": "5084–9",
+    "doi": "10.1073/pnas.0600548103",
+    "errata": [
+      "Erratum in: Proc Natl Acad Sci U S A. 2006 Jul 5;103(27):10526. doi:10.1073/pnas.0604332103. PMID:29507150."
+    ],
+    "vancouver": "Wani MA, Haynes LD, Kim J, Bronson CL, Chaudhury C, Mohanty S, et al. Familial hypercatabolic hypoproteinemia caused by deficiency of the neonatal Fc receptor, FcRn, due to a mutant beta2-microglobulin gene. Proc Natl Acad Sci U S A. 2006;103(13):5084–9. doi:10.1073/pnas.0600548103. PMID:16549777. Erratum in: Proc Natl Acad Sci U S A. 2006 Jul 5;103(27):10526. doi:10.1073/pnas.0604332103. PMID:29507150."
+  },
+  "valleix_2012": {
+    "pmid": "22693999",
+    "authors_first6": [
+      "Valleix S",
+      "Gillmore JD",
+      "Bridoux F",
+      "Mangione PP",
+      "Dogan A",
+      "Nedelec B"
+    ],
+    "n_authors": 26,
+    "title": "Hereditary systemic amyloidosis due to Asp76Asn variant β2-microglobulin",
+    "journal": "N Engl J Med",
+    "year": "2012",
+    "volume": "366",
+    "issue": "24",
+    "pages_or_eloc": "2276–83",
+    "doi": "10.1056/NEJMoa1201356",
+    "errata": [],
+    "vancouver": "Valleix S, Gillmore JD, Bridoux F, Mangione PP, Dogan A, Nedelec B, et al. Hereditary systemic amyloidosis due to Asp76Asn variant β2-microglobulin. N Engl J Med. 2012;366(24):2276–83. doi:10.1056/NEJMoa1201356. PMID:22693999."
+  },
+  "kozicky_2026": {
+    "pmid": "43083662",
+    "authors_first6": [
+      "Kozicky LK",
+      "Pyzik M",
+      "Baker K",
+      "Hanley T",
+      "Roopenian DC",
+      "Lencer WI"
+    ],
+    "n_authors": 8,
+    "title": "Neonatal Fc receptor orchestrates signaling in myeloid cells upon IgG immune complex engagement",
+    "journal": "J Exp Med",
+    "year": "2027",
+    "volume": "224",
+    "issue": "1",
+    "pages_or_eloc": "e20251940",
+    "doi": "10.1084/jem.20251940",
+    "errata": [],
+    "vancouver": "Kozicky LK, Pyzik M, Baker K, Hanley T, Roopenian DC, Lencer WI, et al. Neonatal Fc receptor orchestrates signaling in myeloid cells upon IgG immune complex engagement. J Exp Med. 2027;224(1):e20251940. doi:10.1084/jem.20251940. PMID:43083662."
+  },
+  "jin_2026": {
+    "pmid": "43107414",
+    "authors_first6": [
+      "Jin L",
+      "Chen J",
+      "Li Z",
+      "Yan X",
+      "Jiang Q",
+      "He D"
+    ],
+    "n_authors": 17,
+    "title": "Multi-Omics Profiling Identifies Treatment-Associated Molecular Signatures in Peripheral Blood Following FcRn Blockade with Efgartigimod",
+    "journal": "Immunotargets Ther",
+    "year": "2026",
+    "volume": "15",
+    "issue": "",
+    "pages_or_eloc": "635711",
+    "doi": "10.2147/ITT.S635711",
+    "errata": [],
+    "vancouver": "Jin L, Chen J, Li Z, Yan X, Jiang Q, He D, et al. Multi-Omics Profiling Identifies Treatment-Associated Molecular Signatures in Peripheral Blood Following FcRn Blockade with Efgartigimod. Immunotargets Ther. 2026;15:635711. doi:10.2147/ITT.S635711. PMID:43107414."
+  },
+  "mamrut_2017": {
+    "pmid": "28549776",
+    "authors_first6": [
+      "Mamrut S",
+      "Avidan N",
+      "Truffault F",
+      "Staun-Ram E",
+      "Sharshar T",
+      "Eymard B"
+    ],
+    "n_authors": 12,
+    "title": "Methylome and transcriptome profiling in Myasthenia Gravis monozygotic twins",
+    "journal": "J Autoimmun",
+    "year": "2017",
+    "volume": "82",
+    "issue": "",
+    "pages_or_eloc": "62–73",
+    "doi": "10.1016/j.jaut.2017.05.005",
+    "errata": [],
+    "vancouver": "Mamrut S, Avidan N, Truffault F, Staun-Ram E, Sharshar T, Eymard B, et al. Methylome and transcriptome profiling in Myasthenia Gravis monozygotic twins. J Autoimmun. 2017;82:62–73. doi:10.1016/j.jaut.2017.05.005. PMID:28549776."
+  },
+  "sengupta_2018": {
+    "pmid": "30308012",
+    "authors_first6": [
+      "Sengupta M",
+      "Wang BD",
+      "Lee NH",
+      "Marx A",
+      "Kusner LL",
+      "Kaminski HJ"
+    ],
+    "n_authors": 6,
+    "title": "MicroRNA and mRNA expression associated with ectopic germinal centers in thymus of myasthenia gravis",
+    "journal": "PLoS One",
+    "year": "2018",
+    "volume": "13",
+    "issue": "10",
+    "pages_or_eloc": "e0205464",
+    "doi": "10.1371/journal.pone.0205464",
+    "errata": [],
+    "vancouver": "Sengupta M, Wang BD, Lee NH, Marx A, Kusner LL, Kaminski HJ. MicroRNA and mRNA expression associated with ectopic germinal centers in thymus of myasthenia gravis. PLoS One. 2018;13(10):e0205464. doi:10.1371/journal.pone.0205464. PMID:30308012."
+  },
+  "li_2024": {
+    "pmid": "39113081",
+    "authors_first6": [
+      "Li L",
+      "Li D",
+      "Jin J",
+      "Xu F",
+      "He N",
+      "Ren Y"
+    ],
+    "n_authors": 15,
+    "title": "FOSL1-mediated LINC01566 negatively regulates CD4+ T-cell activation in myasthenia gravis",
+    "journal": "J Neuroinflammation",
+    "year": "2024",
+    "volume": "21",
+    "issue": "1",
+    "pages_or_eloc": "197",
+    "doi": "10.1186/s12974-024-03194-5",
+    "errata": [],
+    "vancouver": "Li L, Li D, Jin J, Xu F, He N, Ren Y, et al. FOSL1-mediated LINC01566 negatively regulates CD4+ T-cell activation in myasthenia gravis. J Neuroinflammation. 2024;21(1):197. doi:10.1186/s12974-024-03194-5. PMID:39113081."
+  }
+}

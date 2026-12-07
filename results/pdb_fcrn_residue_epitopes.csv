@@ -1,0 +1,216 @@
+pdb_id,partner_label,subunit,auth_seq_id,uniprot_pos,mature_pos,aa1,apo_sasa_a2,complex_sasa_a2,delta_sasa_a2,in_4n0u_igg_epitope,in_4n0u_hsa_epitope
+4N0U,IgG1-Fc + HSA,FCGRT,33,56,33,Q,25.06,23.28,1.79,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,42,65,42,R,164.45,73.15,91.3,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,44,67,44,E,78.75,9.46,69.28,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,46,69,46,E,68.27,34.31,33.96,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,47,70,47,P,35.52,25.95,9.57,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,49,72,49,G,56.6,34.06,22.53,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,50,73,50,A,48.03,13.52,34.51,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,52,75,52,V,74.26,27.81,46.45,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,53,76,53,W,209.1,17.4,191.7,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,54,77,54,E,20.89,17.43,3.46,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,55,78,55,N,103.76,83.7,20.07,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,56,79,56,Q,43.39,24.29,19.1,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,57,80,57,V,67.88,36.56,31.31,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,58,81,58,S,79.85,6.89,72.96,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,59,82,59,W,158.2,14.01,144.19,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,60,83,60,Y,20.34,18.98,1.36,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,61,84,61,W,40.23,11.27,28.96,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,62,85,62,E,87.73,3.7,84.03,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,63,86,63,K,123.7,52.87,70.83,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,65,88,65,T,8.23,1.49,6.74,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,66,89,66,T,83.32,37.06,46.26,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,69,92,69,R,118.16,88.17,29.99,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,86,109,86,G,35.87,30.95,4.92,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,88,111,88,Y,41.32,13.95,27.38,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,112,135,112,L,15.45,0.5,14.95,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,113,136,113,N,46.29,27.43,18.86,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,114,137,114,G,17.87,16.42,1.45,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,115,138,115,E,70.33,5.07,65.26,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,116,139,116,E,80.91,56.65,24.26,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,130,153,130,D,133.79,68.95,64.84,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,131,154,131,W,111.29,28.98,82.31,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,132,155,132,P,93.1,22.53,70.57,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,133,156,133,E,71.43,9.81,61.62,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,135,158,135,L,93.75,57.65,36.1,True,False
+4N0U,IgG1-Fc + HSA,FCGRT,149,172,149,N,85.68,40.49,45.19,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,150,173,150,K,107.66,84.05,23.61,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,152,175,152,L,42.1,19.86,22.24,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,153,176,153,T,68.33,15.18,53.15,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,156,179,156,L,87.42,48.52,38.9,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,157,180,157,F,110.45,21.64,88.81,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,161,184,161,H,96.33,66.16,30.17,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,165,188,165,E,60.09,52.95,7.13,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,172,195,172,G,65.66,30.73,34.94,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,173,196,173,N,36.8,16.43,20.38,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,176,199,176,W,84.13,37.7,46.44,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,230,253,230,S,38.79,20.16,18.63,False,True
+4N0U,IgG1-Fc + HSA,FCGRT,231,254,231,D,55.67,37.17,18.5,False,True
+4N0U,IgG1-Fc + HSA,B2M,1,21,1,I,119.76,33.02,86.75,True,False
+4N0U,IgG1-Fc + HSA,B2M,2,22,2,Q,116.26,74.88,41.38,True,False
+4N0U,IgG1-Fc + HSA,B2M,3,23,3,R,98.44,88.88,9.57,True,False
+4N0U,IgG1-Fc + HSA,B2M,4,24,4,T,79.91,66.83,13.08,True,False
+4N0U,IgG1-Fc + HSA,B2M,12,32,12,R,43.82,23.28,20.55,False,True
+4N0U,IgG1-Fc + HSA,B2M,20,40,20,S,56.27,52.64,3.63,False,True
+4N0U,IgG1-Fc + HSA,B2M,22,42,22,F,53.09,10.82,42.27,False,True
+4N0U,IgG1-Fc + HSA,B2M,48,68,48,K,167.33,165.62,1.71,False,True
+4N0U,IgG1-Fc + HSA,B2M,50,70,50,E,109.2,70.48,38.72,False,True
+4N0U,IgG1-Fc + HSA,B2M,67,87,67,Y,39.0,18.48,20.52,False,True
+4N0U,IgG1-Fc + HSA,B2M,69,89,69,E,114.59,102.2,12.39,False,True
+4N0U,IgG1-Fc + HSA,B2M,85,105,85,V,96.56,87.5,9.06,True,False
+4N0U,IgG1-Fc + HSA,B2M,86,106,86,T,42.5,25.7,16.8,True,False
+9MI6,Nipocalimab Fab,FCGRT,80,103,80,K,131.53,126.73,4.8,False,False
+9MI6,Nipocalimab Fab,FCGRT,81,104,81,A,26.92,17.21,9.71,False,False
+9MI6,Nipocalimab Fab,FCGRT,82,105,82,L,43.09,4.85,38.25,False,False
+9MI6,Nipocalimab Fab,FCGRT,83,106,83,G,24.11,10.19,13.92,False,False
+9MI6,Nipocalimab Fab,FCGRT,84,107,84,G,79.55,38.26,41.3,False,False
+9MI6,Nipocalimab Fab,FCGRT,85,108,85,K,186.41,115.65,70.76,False,False
+9MI6,Nipocalimab Fab,FCGRT,86,109,86,G,41.22,9.6,31.62,True,False
+9MI6,Nipocalimab Fab,FCGRT,87,110,87,P,87.06,69.35,17.71,False,False
+9MI6,Nipocalimab Fab,FCGRT,88,111,88,Y,43.94,7.49,36.45,True,False
+9MI6,Nipocalimab Fab,FCGRT,112,135,112,L,25.75,9.9,15.85,True,False
+9MI6,Nipocalimab Fab,FCGRT,113,136,113,N,51.52,9.9,41.61,True,False
+9MI6,Nipocalimab Fab,FCGRT,115,138,115,E,108.85,91.46,17.38,True,False
+9MI6,Nipocalimab Fab,FCGRT,116,139,116,E,110.36,106.12,4.24,True,False
+9MI6,Nipocalimab Fab,FCGRT,129,152,129,G,42.22,25.59,16.63,False,False
+9MI6,Nipocalimab Fab,FCGRT,130,153,130,D,142.37,21.95,120.41,True,False
+9MI6,Nipocalimab Fab,FCGRT,131,154,131,W,169.94,17.04,152.9,True,False
+9MI6,Nipocalimab Fab,FCGRT,132,155,132,P,93.68,4.84,88.85,True,False
+9MI6,Nipocalimab Fab,FCGRT,133,156,133,E,66.38,10.01,56.38,True,False
+9MI6,Nipocalimab Fab,FCGRT,135,158,135,L,93.09,23.78,69.31,True,False
+9MI6,Nipocalimab Fab,FCGRT,136,159,136,A,31.23,14.76,16.48,False,False
+9MI6,Nipocalimab Fab,FCGRT,139,162,139,Q,93.66,80.22,13.44,False,False
+9MI6,Nipocalimab Fab,B2M,1,21,1,I,78.15,45.68,32.47,True,False
+9MI6,Nipocalimab Fab,B2M,2,22,2,Q,123.27,85.17,38.1,True,False
+9MI6,Nipocalimab Fab,B2M,32,52,32,P,38.24,18.62,19.62,False,False
+9MI6,Nipocalimab Fab,B2M,85,105,85,V,100.95,74.53,26.42,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,88,111,88,Y,42.68,27.04,15.64,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,112,135,112,L,20.27,0.63,19.64,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,113,136,113,N,59.02,31.86,27.17,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,114,137,114,G,4.93,3.81,1.12,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,115,138,115,E,106.09,11.69,94.41,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,116,139,116,E,87.02,84.9,2.12,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,117,140,117,F,17.56,8.88,8.68,False,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,127,150,127,W,15.82,13.59,2.23,False,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,128,151,128,G,22.52,15.35,7.17,False,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,129,152,129,G,47.45,23.84,23.61,False,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,130,153,130,D,134.89,89.42,45.48,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,131,154,131,W,122.1,12.45,109.64,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,132,155,132,P,94.6,15.92,78.68,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,133,156,133,E,66.2,7.93,58.28,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,134,157,134,A,1.75,0.0,1.75,False,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,135,158,135,L,102.49,48.68,53.81,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),FCGRT,138,161,138,S,16.91,12.34,4.58,False,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),B2M,1,21,1,I,71.53,42.74,28.79,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),B2M,2,22,2,Q,115.47,103.97,11.5,True,False
+7Q15,Efgartigimod (IgG1-Fc-MST-HN),B2M,3,23,3,R,76.68,61.3,15.38,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,93,116,93,L,30.32,24.53,5.79,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,97,120,97,E,85.05,73.21,11.83,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,99,122,99,G,32.08,27.68,4.4,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,100,123,100,P,98.35,84.77,13.59,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,103,126,103,T,73.78,68.54,5.25,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,105,128,105,V,85.32,21.79,63.53,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,106,129,106,P,45.73,15.68,30.05,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,107,130,107,T,47.05,26.8,20.26,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,108,131,108,A,9.19,0.37,8.83,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,109,132,109,K,69.06,9.18,59.88,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,113,136,113,N,50.94,46.16,4.78,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,115,138,115,E,75.44,41.51,33.93,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,116,139,116,E,91.14,34.31,56.84,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,117,140,117,F,11.08,0.81,10.27,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,118,141,118,M,6.32,0.45,5.88,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,119,142,119,N,67.39,4.38,63.02,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,120,143,120,F,6.25,0.0,6.25,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,121,144,121,D,53.24,3.37,49.87,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,122,145,122,L,34.47,17.7,16.77,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,123,146,123,K,101.83,65.12,36.71,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,124,147,124,Q,129.71,92.92,36.79,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,128,151,128,G,20.24,9.31,10.93,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,129,152,129,G,39.17,5.03,34.14,False,False
+6FGB,Rozanolixizumab Fab,FCGRT,130,153,130,D,153.93,8.81,145.12,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,131,154,131,W,84.43,10.54,73.89,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,132,155,132,P,101.77,80.76,21.01,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,133,156,133,E,60.5,37.71,22.8,True,False
+6FGB,Rozanolixizumab Fab,FCGRT,135,158,135,L,97.24,94.97,2.26,True,False
+6FGB,Rozanolixizumab Fab,B2M,1,21,1,I,87.27,81.98,5.28,True,False
+6FGB,Rozanolixizumab Fab,B2M,58,78,58,K,189.75,125.55,64.2,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,79,102,79,F,34.13,30.9,3.24,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,80,103,80,K,128.34,55.0,73.34,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,81,104,81,A,31.22,5.96,25.26,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,82,105,82,L,30.89,25.41,5.48,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,83,106,83,G,75.91,3.65,72.26,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,84,107,84,G,67.27,55.37,11.91,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,123,146,123,K,181.01,110.78,70.23,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,124,147,124,Q,143.74,79.81,63.93,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,125,148,125,G,9.81,0.0,9.81,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,130,153,130,D,117.56,102.61,14.96,True,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,131,154,131,W,87.01,86.0,1.0,True,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,132,155,132,P,101.59,21.51,80.08,True,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,133,156,133,E,71.28,66.78,4.49,True,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,135,158,135,L,111.88,58.42,53.46,True,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,136,159,136,A,28.12,6.13,21.99,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,139,162,139,Q,93.76,53.74,40.02,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,140,163,140,R,65.6,24.84,40.77,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,142,165,142,Q,62.86,38.7,24.16,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,143,166,143,Q,132.92,48.38,84.54,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,145,168,145,D,130.03,36.76,93.28,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,146,169,146,K,133.69,34.57,99.12,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,148,171,148,A,13.01,2.01,11.0,False,False
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,149,172,149,N,90.33,1.9,88.42,False,True
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,150,173,150,K,100.23,81.26,18.97,False,True
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,152,175,152,L,37.24,2.26,34.97,False,True
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,153,176,153,T,68.98,9.06,59.92,False,True
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,156,179,156,L,75.1,66.67,8.43,False,True
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,157,180,157,F,126.74,56.92,69.82,False,True
+9TF0,Echovirus 18 capsid (VP1-VP4),FCGRT,158,181,158,S,44.21,38.74,5.47,False,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,132,132,109,K,75.11,65.94,9.17,False,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,135,135,112,L,20.97,9.33,11.63,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,136,136,113,N,72.22,60.49,11.73,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,138,138,115,E,127.31,60.05,67.26,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,139,139,116,E,103.11,66.4,36.71,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,140,140,117,F,21.36,0.0,21.36,False,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,141,141,118,M,2.73,0.13,2.61,False,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,142,142,119,N,63.87,32.51,31.36,False,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,152,152,129,G,36.38,21.12,15.26,False,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,153,153,130,D,125.84,28.46,97.39,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,154,154,131,W,149.54,2.52,147.03,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,155,155,132,P,95.49,64.29,31.2,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,156,156,133,E,74.71,29.83,44.88,True,False
+9WYD,Human Astrovirus 8 VP27 spike,FCGRT,158,158,135,L,75.34,70.93,4.4,True,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,29,52,29,W,38.7,17.07,21.64,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,32,55,32,P,47.92,42.9,5.02,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,33,56,33,Q,22.31,18.03,4.28,False,True
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,34,57,34,Q,45.37,7.94,37.42,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,48,71,48,C,24.96,16.99,7.97,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,49,72,49,G,52.59,43.11,9.48,False,True
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,228,251,228,P,27.17,8.3,18.87,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,229,252,229,N,5.82,0.13,5.69,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,230,253,230,S,49.47,22.15,27.32,False,True
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,231,254,231,D,65.08,61.29,3.79,False,True
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,232,255,232,G,27.01,3.76,23.26,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",FCGRT,234,257,234,F,20.13,15.6,4.53,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",B2M,52,72,52,S,36.9,3.98,32.92,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",B2M,53,73,53,D,56.32,50.95,5.37,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",B2M,55,75,55,S,2.64,0.63,2.01,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",B2M,63,83,63,Y,40.1,28.66,11.45,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",B2M,65,85,65,L,6.27,0.0,6.27,False,False
+6C98,"UCB-84 (ER7, (R)-dihydro)",B2M,67,87,67,Y,41.16,31.37,9.78,False,True
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,29,52,29,W,38.59,15.32,23.27,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,32,55,32,P,46.75,42.51,4.24,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,33,56,33,Q,26.33,21.68,4.65,False,True
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,34,57,34,Q,49.91,7.59,42.31,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,48,71,48,C,23.78,10.31,13.46,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,49,72,49,G,58.94,34.35,24.59,False,True
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,228,251,228,P,25.79,6.67,19.12,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,229,252,229,N,5.49,0.24,5.25,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,230,253,230,S,43.7,13.09,30.61,False,True
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,231,254,231,D,68.89,57.06,11.83,False,True
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,232,255,232,G,31.65,5.45,26.2,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",FCGRT,234,257,234,F,18.49,12.96,5.53,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,51,71,51,H,105.94,104.49,1.45,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,52,72,52,S,37.82,3.84,33.98,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,53,73,53,D,53.99,48.06,5.94,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,55,75,55,S,2.39,0.38,2.01,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,63,83,63,Y,38.23,27.54,10.69,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,65,85,65,L,6.0,0.0,6.0,False,False
+6C99,"UCB-303 (EQY, (R)-dihydro)",B2M,67,87,67,Y,37.18,25.11,12.07,False,True

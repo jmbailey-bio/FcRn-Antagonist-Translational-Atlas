@@ -1,0 +1,119 @@
+gene,uniprot_accession,protein_length_aa,feature_type,start_aa,end_aa,description
+FCGRT,P55899,365,Signal,1,23,
+FCGRT,P55899,365,Chain,24,365,IgG receptor FcRn large subunit p51
+FCGRT,P55899,365,Topological domain,24,297,Extracellular
+FCGRT,P55899,365,Transmembrane,298,321,Helical
+FCGRT,P55899,365,Topological domain,322,365,Cytoplasmic
+FCGRT,P55899,365,Domain,202,289,Ig-like C1-type
+FCGRT,P55899,365,Glycosylation,125,125,N-linked (GlcNAc...) asparagine
+FCGRT,P55899,365,Disulfide bond,119,182,
+FCGRT,P55899,365,Disulfide bond,221,275,
+B2M,P61769,119,Signal,1,20,
+B2M,P61769,119,Chain,21,119,Beta-2-microglobulin
+B2M,P61769,119,Chain,22,119,Beta-2-microglobulin form pI 5.3
+B2M,P61769,119,Domain,25,113,Ig-like C1-type
+B2M,P61769,119,Glycosylation,21,21,N-linked (Glc) (glycation) isoleucine; in hemodialysis-associated amyloidosis
+B2M,P61769,119,Glycosylation,39,39,N-linked (Glc) (glycation) lysine; in vitro
+B2M,P61769,119,Glycosylation,61,61,N-linked (Glc) (glycation) lysine; in vitro
+B2M,P61769,119,Glycosylation,68,68,N-linked (Glc) (glycation) lysine; in vitro
+B2M,P61769,119,Glycosylation,78,78,N-linked (Glc) (glycation) lysine; in vitro
+B2M,P61769,119,Glycosylation,111,111,N-linked (Glc) (glycation) lysine; in vitro
+B2M,P61769,119,Glycosylation,114,114,N-linked (Glc) (glycation) lysine; in vitro
+B2M,P61769,119,Disulfide bond,45,100,
+CHRNA1,P02708,457,Signal,1,20,
+CHRNA1,P02708,457,Chain,21,457,Acetylcholine receptor subunit alpha
+CHRNA1,P02708,457,Topological domain,21,232,Extracellular
+CHRNA1,P02708,457,Transmembrane,233,253,Helical
+CHRNA1,P02708,457,Topological domain,254,264,Cytoplasmic
+CHRNA1,P02708,457,Transmembrane,265,285,Helical
+CHRNA1,P02708,457,Topological domain,286,296,Extracellular
+CHRNA1,P02708,457,Transmembrane,297,317,Helical
+CHRNA1,P02708,457,Topological domain,318,427,Cytoplasmic
+CHRNA1,P02708,457,Transmembrane,428,448,Helical
+CHRNA1,P02708,457,Topological domain,449,457,Extracellular
+CHRNA1,P02708,457,Glycosylation,161,161,N-linked (GlcNAc...) asparagine
+CHRNA1,P02708,457,Disulfide bond,148,162,
+CHRNA1,P02708,457,Disulfide bond,212,213,Associated with receptor activation
+MUSK,O15146,869,Signal,1,23,
+MUSK,O15146,869,Chain,24,869,"Muscle, skeletal receptor tyrosine-protein kinase"
+MUSK,O15146,869,Topological domain,24,495,Extracellular
+MUSK,O15146,869,Transmembrane,496,516,Helical
+MUSK,O15146,869,Topological domain,517,869,Cytoplasmic
+MUSK,O15146,869,Domain,28,116,Ig-like 1
+MUSK,O15146,869,Domain,121,205,Ig-like 2
+MUSK,O15146,869,Domain,212,302,Ig-like 3
+MUSK,O15146,869,Domain,312,450,FZ
+MUSK,O15146,869,Domain,575,856,Protein kinase
+MUSK,O15146,869,Active site,725,725,Proton acceptor
+MUSK,O15146,869,Binding site,581,589,
+MUSK,O15146,869,Binding site,609,609,
+MUSK,O15146,869,Glycosylation,222,222,N-linked (GlcNAc...) asparagine
+MUSK,O15146,869,Glycosylation,338,338,N-linked (GlcNAc...) asparagine
+MUSK,O15146,869,Disulfide bond,49,99,
+MUSK,O15146,869,Disulfide bond,98,112,
+MUSK,O15146,869,Disulfide bond,142,190,
+MUSK,O15146,869,Disulfide bond,233,282,
+MUSK,O15146,869,Disulfide bond,317,382,
+MUSK,O15146,869,Disulfide bond,325,375,
+MUSK,O15146,869,Disulfide bond,366,406,
+MUSK,O15146,869,Disulfide bond,394,447,
+MUSK,O15146,869,Disulfide bond,398,434,
+ALB,P02768,609,Signal,1,18,
+ALB,P02768,609,Propeptide,19,24,
+ALB,P02768,609,Chain,25,609,Albumin
+ALB,P02768,609,Domain,19,210,Albumin 1
+ALB,P02768,609,Domain,211,403,Albumin 2
+ALB,P02768,609,Domain,404,601,Albumin 3
+ALB,P02768,609,Binding site,27,27,
+ALB,P02768,609,Binding site,30,30,
+ALB,P02768,609,Binding site,37,37,
+ALB,P02768,609,Binding site,91,91,
+ALB,P02768,609,Binding site,264,264,
+ALB,P02768,609,Binding site,268,268,
+ALB,P02768,609,Binding site,271,271,
+ALB,P02768,609,Binding site,273,273,
+ALB,P02768,609,Binding site,273,273,
+ALB,P02768,609,Binding site,276,276,
+ALB,P02768,609,Binding site,279,279,
+ALB,P02768,609,Binding site,283,283,
+ALB,P02768,609,Glycosylation,36,36,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,75,75,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,161,161,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,186,186,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,223,223,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,249,249,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,257,257,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,300,300,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,305,305,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,337,337,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,341,341,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,342,342,N-linked (GlcNAc...) asparagine; in variant Redhill
+ALB,P02768,609,Glycosylation,347,347,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,375,375,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,402,402,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,437,437,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,463,463,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,468,468,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,518,518,N-linked (GlcNAc...) asparagine; in variant Casebrook
+ALB,P02768,609,Glycosylation,549,549,N-linked (Glc) (glycation) lysine
+ALB,P02768,609,Glycosylation,558,558,N-linked (Glc) (glycation) lysine; alternate
+ALB,P02768,609,Glycosylation,560,560,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,569,569,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Glycosylation,597,597,N-linked (Glc) (glycation) lysine; in vitro
+ALB,P02768,609,Disulfide bond,77,86,
+ALB,P02768,609,Disulfide bond,99,115,
+ALB,P02768,609,Disulfide bond,114,125,
+ALB,P02768,609,Disulfide bond,148,193,
+ALB,P02768,609,Disulfide bond,192,201,
+ALB,P02768,609,Disulfide bond,224,270,
+ALB,P02768,609,Disulfide bond,269,277,
+ALB,P02768,609,Disulfide bond,289,303,
+ALB,P02768,609,Disulfide bond,302,313,
+ALB,P02768,609,Disulfide bond,340,385,
+ALB,P02768,609,Disulfide bond,384,393,
+ALB,P02768,609,Disulfide bond,416,462,
+ALB,P02768,609,Disulfide bond,461,472,
+ALB,P02768,609,Disulfide bond,485,501,
+ALB,P02768,609,Disulfide bond,500,511,
+ALB,P02768,609,Disulfide bond,538,583,
+ALB,P02768,609,Disulfide bond,582,591,

@@ -1,0 +1,10 @@
+gene,ensembl_id,approved_name,gnomad_lof_oe,gnomad_loeuf,gnomad_pli,gnomad_lof_obs,gnomad_lof_exp,gnomad_mis_z,gnomad_mis_oe,gnomad_syn_z,tract_ab_approved,tract_ab_accessible,tract_sm_approved,tract_sm_ligand_or_pocket,tract_other_approved,safety_liability_count,safety_liabilities_sample
+FCGRT,ENSG00000104870,Fc gamma receptor and transporter,0.3643,0.5792,0.76866,13,35.68,0.3902,0.958,-0.6674,True,True,False,False,True,0,
+B2M,ENSG00000166710,beta-2-microglobulin,0.2068,0.5344,0.94755,3,14.51,1.2142,0.7601,0.636,False,True,False,True,False,0,
+ALB,ENSG00000163631,albumin,0.4965,0.6532,0.000142,37,74.52,0.5365,0.9531,0.0973,False,True,False,True,False,0,
+CHRNA1,ENSG00000138435,cholinergic receptor nicotinic alpha 1 subunit,0.7438,0.9861,0.0,35,47.06,1.4926,0.8561,-0.2171,False,True,True,True,False,23,abuse potential; analgesia; analgesic effects; antihypertensive agent; apnoea
+MUSK,ENSG00000030304,muscle associated receptor tyrosine kinase,0.6202,0.7764,0.0,55,88.68,0.7715,0.9448,0.148,False,True,False,True,False,0,
+LRP4,ENSG00000134569,LDL receptor related protein 4,0.4311,0.5113,0.000703,95,220.34,5.4045,0.7499,0.9958,False,False,False,False,False,0,
+C5,ENSG00000106804,complement C5,0.6399,0.7363,0.0,140,218.78,2.5909,0.8631,1.5595,True,True,False,True,True,0,
+FCGR2B,ENSG00000072694,Fc gamma receptor IIb,0.7259,1.0764,2.9e-05,18,24.8,2.0411,0.7226,1.7548,False,True,False,False,False,0,
+FCGR3A,ENSG00000203747,Fc gamma receptor IIIa,0.5393,0.8575,0.009987,13,24.1,1.5569,0.7885,1.08,False,True,False,False,False,0,

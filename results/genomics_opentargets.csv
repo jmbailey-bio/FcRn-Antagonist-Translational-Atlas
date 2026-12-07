@@ -1,0 +1,73 @@
+gene,ensembl_id,disease_id,clinical_name,ontology_name,ot_overall_score,association_present,genetic_association,known_drug_or_clinical,literature,rna_expression,animal_model,affected_pathway,somatic_mutation
+FCGRT,ENSG00000104870,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.60656,True,0.0,0.974213,0.470643,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.47322,True,0.0,0.7685,0.198217,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.410372,True,0.0,0.662397,0.252684,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.2945,True,0.0,0.469458,0.29946,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.294422,True,0.0,0.48192,0.047621,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.308248,True,0.0,0.501602,0.108852,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.305891,True,0.0,0.501543,0.032487,0.0,0.0,0.0,0.0
+FCGRT,ENSG00000104870,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.085845,True,0.0,0.13784,0.067379,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.008192,True,0.0,0.0,0.067379,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.003696,True,0.0,0.0,0.030397,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.04404,True,0.0,0.0,0.362211,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.014817,True,0.0,0.0,0.121866,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.002957,True,0.0,0.0,0.024317,0.0,0.0,0.0,0.0
+B2M,ENSG00000166710,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.003696,True,0.0,0.0,0.030397,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.087576,True,0.0,0.0,0.720283,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.018278,True,0.0,0.0,0.150331,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.042233,True,0.0,0.0,0.34735,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.108372,True,0.0,0.0,0.891321,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.012201,True,0.0,0.0,0.100349,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.033221,True,0.0,0.0,0.273231,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.009578,True,0.0,0.0,0.078778,0.0,0.0,0.0,0.0
+ALB,ENSG00000163631,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.019706,True,0.0,0.0,0.162076,0.0,0.0,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.097884,True,0.0,0.0,0.733974,0.0,0.284329,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.036677,True,0.0,0.0,0.0,0.0,0.301655,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.022914,True,0.0,0.0,0.188459,0.0,0.0,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+CHRNA1,ENSG00000138435,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.128012,True,0.0,0.0,0.984243,0.0,0.27442,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.036418,True,0.0,0.0,0.070989,0.0,0.281776,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.039861,True,0.0,0.0,0.32784,0.0,0.0,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.001478,True,0.0,0.0,0.012159,0.0,0.0,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.005596,True,0.0,0.0,0.046026,0.0,0.0,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MUSK,ENSG00000030304,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.004689,True,0.0,0.0,0.038566,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.113191,True,0.0,0.0,0.930955,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+LRP4,ENSG00000134569,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.586041,True,0.0,0.92526,0.774662,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.006727,True,0.0,0.0,0.055327,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.007399,True,0.0,0.0,0.060857,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.056826,True,0.0,0.0,0.467374,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.002217,True,0.0,0.0,0.018238,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.004989,True,0.0,0.0,0.041035,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.334297,True,0.0,0.545449,0.088879,0.0,0.0,0.0,0.0
+C5,ENSG00000106804,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.516444,True,0.0,0.83715,0.247219,0.0,0.0,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.013626,True,0.0,0.0,0.112067,0.0,0.0,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.017399,True,0.0,0.0,0.143097,0.0,0.0,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.065684,True,0.0,0.0,0.471514,0.0,0.274846,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.526368,True,0.599161,0.165492,0.965375,0.0,0.357706,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.045455,True,0.0,0.0,0.082071,0.053633,0.347372,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.002217,True,0.0,0.0,0.018238,0.0,0.0,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+FCGR2B,ENSG00000072694,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0009688,myasthenia gravis,myasthenia gravis,0.01236,True,0.0,0.0,0.10166,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0006702,CIDP,chronic inflammatory demyelinating polyradiculoneuropathy,0.0,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0008558,immune thrombocytopenia,autoimmune thrombocytopenic purpura,0.081116,True,0.0,0.0,0.667145,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0007915,systemic lupus erythematosus,systemic lupus erythematosus,0.101226,True,0.0,0.0,0.832546,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0010030,Sjogren syndrome,Sjogren syndrome,0.007392,True,0.0,0.0,0.060793,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0008219,pemphigus vulgaris,pemphigus vulgaris,0.001478,True,0.0,0.0,0.012159,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0019082,bullous pemphigoid,bullous pemphigoid,0.007392,True,0.0,0.0,0.060793,0.0,0.0,0.0,0.0
+FCGR3A,ENSG00000203747,MONDO_0019100,neuromyelitis optica,neuromyelitis optica,0.009555,True,0.0,0.0,0.078589,0.0,0.0,0.0,0.0

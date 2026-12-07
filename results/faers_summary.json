@@ -1,0 +1,21 @@
+{
+  "data_source": "Official FDA FAERS ASCII quarterly extracts (2024Q3-2026Q3)",
+  "extract_max_fda_dt": "20260930",
+  "imaavy_window_start": "20250429",
+  "n_deleted_primaryids_excluded": 99,
+  "n_dedup_mg_cidp_pool_all_dates": 11297,
+  "n_index_biologic_cases_all_dates": 7614,
+  "n_endpoint_rows": 1173,
+  "n_ddi_scenarios": 11,
+  "n_demographic_profiles": 16,
+  "n_broad_albumin_fcrn_mg_reports": 3,
+  "am_roz_ps_ivig_coreported": "0/10",
+  "am_nipo_ps_ivig_coreported": "0/2",
+  "am_rav_ps_ivig_coreported": "2/6",
+  "post_imaavy_rav_ps_fda_dt": 2872,
+  "post_imaavy_rav_ps_init_fda_dt": 2001,
+  "post_imaavy_c5_ps_fda_dt": 4284,
+  "post_imaavy_c5_ps_init_fda_dt": 3056,
+  "serious_definition": "Any FAERS outcome code DE, LT, HO, DS, CA, RI, or OT",
+  "suspect_definition": "role_cod PS mapped to drugcharacterization 1"
+}
