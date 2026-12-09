@@ -916,7 +916,7 @@ def main() -> None:
     # Fully CSV-driven README.md (zero hardcoded empirical literals!)
     readme = f"""# FcRn Antagonist Translational Atlas
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/FcRn-Antagonist-Translational-Atlas/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943304.svg)](https://doi.org/10.5281/zenodo.24943304)
 
 **Comparative Structural Epitopes, Genetics, Blood Transcriptomics, and Pharmacovigilance of FcRn Antagonists in Myasthenia Gravis**
